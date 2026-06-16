@@ -1,0 +1,21 @@
+# math-modeling-pro dependencies
+
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Optimization
+scikit-learn>=1.3.0
+
+# Document processing
+python-docx>=1.0.0
+openpyxl>=3.1.0
+PyPDF2>=3.0.0
+
+# Academic search (paper-search skill)
+requests>=2.28.0
+
+# Reproducibility
+# SEED = 2026 — fixed in all generated code
